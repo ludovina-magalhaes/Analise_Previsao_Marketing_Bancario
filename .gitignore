@@ -125,6 +125,7 @@ celerybeat.pid
 
 # Environments
 .env
+<<<<<<< HEAD
 .venv
 env/
 venv/
@@ -174,3 +175,6 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+=======
+marketing_github/
+>>>>>>> 5be66f4 (Update bank marketing analysis and statistics notebooks)
